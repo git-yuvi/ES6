@@ -1,4 +1,4 @@
-// Updated Todo list in Js
+// Updated Todo list in JavaScript
 
 import { useEffect, useState } from "react"
 
