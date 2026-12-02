@@ -1,4 +1,4 @@
-//Maintaining JSON Data in JavaScript
+//Maintaining JSON Data in JScript
 {
              "name":"steve smith",
              "formats":{
