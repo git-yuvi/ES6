@@ -1,4 +1,4 @@
-//JavaScript Scatter plot
+//JavaScript Scatter plot 
 <html>
 <body>
 
