@@ -1,4 +1,4 @@
-//Plotting Equations in JavaScript
+//Plotting Equations in JScript
 <html>
 <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
 
