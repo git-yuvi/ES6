@@ -1,4 +1,4 @@
-//Horizontal Bar Chart
+//Horizontal Bar Chart 
 <html>
 <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
 <body>
