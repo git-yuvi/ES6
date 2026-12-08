@@ -1,4 +1,4 @@
-//JavaScript Validation
+//JScript Validation
 <html>
 <head>
 <script>
