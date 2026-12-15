@@ -1,4 +1,4 @@
-// Json Data in cricket stats
+// Json Data in cricket stat
 "bowlers":[
           {
              "name":"mitchell starc",
