@@ -1,4 +1,5 @@
 //Javascript DOM Collections 
+
 <!DOCTYPE html>
 <html>
 <body>
