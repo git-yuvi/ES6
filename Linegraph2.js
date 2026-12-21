@@ -1,4 +1,4 @@
-//Line Graph example 2nd vers
+//Line Graph example 2nd version
 <html>
 <script src="https://www.gstatic.com/charts/loader.js"></script>
 <body>
